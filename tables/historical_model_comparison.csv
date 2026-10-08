@@ -1,8 +1,0 @@
-model,cv_accuracy_percent,cv_macro_f1_percent,external_accuracy_percent,external_macro_f1_percent,historical_overall_score,historical_rank,status
-TabPFN,91.53,87.86,97.33,96.03,93.19,1,historical_report_unreproduced_training
-Ridge,91.02,88.14,94.67,92.39,91.56,2,historical_report_unreproduced_training
-Lasso,92.46,88.47,93.33,91.61,91.47,3,historical_report_unreproduced_training
-SVM,88.74,84.79,96.00,94.17,90.93,4,historical_report_unreproduced_training
-XGBoost,91.87,87.13,93.33,90.29,90.66,5,historical_report_unreproduced_training
-Random Forest,90.69,86.87,93.33,90.24,90.28,6,historical_report_unreproduced_training
-MLP,88.57,83.51,93.33,90.68,89.02,7,historical_report_unreproduced_training

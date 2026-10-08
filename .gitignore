@@ -1,7 +1,0 @@
-__pycache__/
-.pytest_cache/
-.venv/
-*.joblib
-results/runs/
-data/raw/
-results/baseline_v1/artifacts/
