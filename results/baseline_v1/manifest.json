@@ -1,0 +1,158 @@
+{
+  "source_commit": "ee72a877e4609ab60bc2b19cf28db3ed379cbb9f",
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.7.2",
+      "matplotlib": "3.10.8",
+      "tabpfn": null,
+      "xgboost": "3.1.3"
+    }
+  },
+  "files": [
+    {
+      "path": "data/GSE129166.csv",
+      "bytes": 1054156,
+      "sha256": "35291cd6788f8b7801e77afaefa6c8584da7b64ccdf296e5ccfdc20e4c695fe8"
+    },
+    {
+      "path": "data/GSE98320.csv",
+      "bytes": 16106394,
+      "sha256": "1ed31d80e1cd8c5ed5021eb7d66d8e0abe8b8444b1d1b293e5402d9ee51ce518"
+    },
+    {
+      "path": "data/tabpfn_uncertainty_results.csv",
+      "bytes": 187776,
+      "sha256": "318959355f9b2ada41b886139f5674e21ebd8681a65cec3c04b5f78b1a0b7781"
+    },
+    {
+      "path": "Flag_Ambiguity.ipynb",
+      "bytes": 107146,
+      "sha256": "0888a11b1862d50917312bdf62e10cafee255b960f3de73408ca87af5e008451"
+    },
+    {
+      "path": "models/Lasso.ipynb",
+      "bytes": 8775,
+      "sha256": "f043d928e7a09365344399b3e42cbcd51fff0daf15b1196072937079f8dc9d7f"
+    },
+    {
+      "path": "models/MLP_No_TCMR.ipynb",
+      "bytes": 9108,
+      "sha256": "ae50ebc55d6db3954c058549ff6d1173ee3543f88ad98081bdc698f6006443e4"
+    },
+    {
+      "path": "models/MLP_with_TCMR.ipynb",
+      "bytes": 7838,
+      "sha256": "dbe875cbe065a3e469753149e6057cc9558d6dd44e5e4d056394dbf8abb33126"
+    },
+    {
+      "path": "models/Random_Forest.ipynb",
+      "bytes": 9124,
+      "sha256": "dcbe7fde19a5456518bb23187c71b33ef8a6c53e64a2e97b4642d9f2864ea23e"
+    },
+    {
+      "path": "models/Ridge.ipynb",
+      "bytes": 8783,
+      "sha256": "756ba87e7677752942c507ff45f12ff4397e58d7a5180d985f6f9f9b2c12c2e5"
+    },
+    {
+      "path": "models/SVM.ipynb",
+      "bytes": 9288,
+      "sha256": "25c09873bcf70400a460c9fd4fc60bd9fd762f674aeebc9a38310679a40fea6d"
+    },
+    {
+      "path": "models/TabPFN.ipynb",
+      "bytes": 54203,
+      "sha256": "c59f6ad132ed294f6b0bf2f3c5ea7ee956fd60b50fa8312ccfe3215963abe870"
+    },
+    {
+      "path": "models/TabPFN_comparison.ipynb",
+      "bytes": 112667,
+      "sha256": "3557dc6b2f307fc5fc1d5f507259294996e9247f4dcdfc3ce34e0ba3eb9fd4f3"
+    },
+    {
+      "path": "models/xgboost.ipynb",
+      "bytes": 10095,
+      "sha256": "0fc45b318b67a57cf71c840a7e01d84369b27f4ec90d376388deeefdf23979d6"
+    },
+    {
+      "path": "plan (1).md",
+      "bytes": 23074,
+      "sha256": "0dd933877dc13c3438110e86d13610ca4914d198e8e5bde274ada0a2249fd6b6"
+    },
+    {
+      "path": "preprocessing/author/preprocessing_original.R",
+      "bytes": 7272,
+      "sha256": "b69117e0da7f99dff16bbc3255f40ce3be17c95a48414b5ef54f84c516a853e2"
+    },
+    {
+      "path": "preprocessing/updated preprocessing/data_preprocessing.r",
+      "bytes": 52153,
+      "sha256": "a34370f14fcf49018f399c865b208eea5a4dbb50a0b91b466e5e0d2a989b382c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10150,
+      "sha256": "38fa5431679e454e72cdd2678ed98f0ddb98923f7e5c8b855ae2abbea52f4f45"
+    },
+    {
+      "path": "results/model_comparison_results.xlsx",
+      "bytes": 5324,
+      "sha256": "ec52c33a1f269edddae18d400929f93ddb2c272c88cd378f150495a13658c439"
+    },
+    {
+      "path": "results/shap_ambiguity_top_genes.png",
+      "bytes": 65962,
+      "sha256": "66433477d05c28678d358a35761875f0e65fe537f5c1605e41372372bd1d9e61"
+    },
+    {
+      "path": "results/shap_ambiguous_vs_nonambiguous_comparison.csv",
+      "bytes": 58829,
+      "sha256": "eb3956bdf0383cc6053740491c3f80c4ffae4b433562c9837ded920a76714190"
+    },
+    {
+      "path": "results/TabPFN_tuning_comparison.png",
+      "bytes": 66694,
+      "sha256": "170925ce363c83d45e09a2afcf6e1c9a1350a4ee575985b3f284760a70b98421"
+    },
+    {
+      "path": "results/tabpfn_uncertainty_results.csv",
+      "bytes": 187776,
+      "sha256": "318959355f9b2ada41b886139f5674e21ebd8681a65cec3c04b5f78b1a0b7781"
+    },
+    {
+      "path": "shap/shap_aggregate_ambiguity_ranking.csv",
+      "bytes": 20144,
+      "sha256": "f062a1bc26d932dfd68cb436fe706f3f54c38f90a522054c498155196717e4b1"
+    },
+    {
+      "path": "shap/shap_aggregate_ambiguity_ranking_named.csv",
+      "bytes": 24808,
+      "sha256": "a38ee28219af48852ce1bf05cba97c56c88691a3872cd3cd1c298d748ed9782d"
+    },
+    {
+      "path": "shap/shap_ambiguity_top_genes.png",
+      "bytes": 65962,
+      "sha256": "66433477d05c28678d358a35761875f0e65fe537f5c1605e41372372bd1d9e61"
+    },
+    {
+      "path": "shap/shap_ambiguous_vs_nonambiguous_comparison.csv",
+      "bytes": 58829,
+      "sha256": "eb3956bdf0383cc6053740491c3f80c4ffae4b433562c9837ded920a76714190"
+    },
+    {
+      "path": "shap/Shap_Analysis.ipynb",
+      "bytes": 223678,
+      "sha256": "92a39b3b398e81c6c3cc1dd5a649a414483df720eff76bb1bde6cdc81ffc5bbd"
+    },
+    {
+      "path": "shap/shap_per_sample_ambiguous.csv",
+      "bytes": 20525,
+      "sha256": "47aba466bbef6bd3609eafeb3ad8d40754b80d98ebd1b24e358d927415013cba"
+    }
+  ]
+}

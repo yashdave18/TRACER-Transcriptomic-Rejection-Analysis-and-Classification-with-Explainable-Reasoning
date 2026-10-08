@@ -1,0 +1,46 @@
+{
+  "status": "historical_processed_exports; raw checksums and access dates unknown",
+  "audited_on": "2026-10-08",
+  "datasets": {
+    "GSE98320": {
+      "samples": 1181,
+      "features": 767,
+      "class_counts": {
+        "NR": 774,
+        "ABMR": 326,
+        "TCMR": 81
+      },
+      "missing_expression_values": 0,
+      "duplicate_expression_rows": 0,
+      "patient_ids_available": false,
+      "sha256": "1ed31d80e1cd8c5ed5021eb7d66d8e0abe8b8444b1d1b293e5402d9ee51ce518",
+      "path": "data/GSE98320.csv",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98320",
+      "raw_sha256": null,
+      "raw_access_date": null,
+      "annotation_version_reported": "NA36; original annotation files absent locally",
+      "role": "development",
+      "label_source_reported": "molecular archetype"
+    },
+    "GSE129166": {
+      "samples": 77,
+      "features": 767,
+      "class_counts": {
+        "NR": 60,
+        "ABMR": 15,
+        "TCMR": 2
+      },
+      "missing_expression_values": 0,
+      "duplicate_expression_rows": 0,
+      "patient_ids_available": false,
+      "sha256": "35291cd6788f8b7801e77afaefa6c8584da7b64ccdf296e5ccfdc20e4c695fe8",
+      "path": "data/GSE129166.csv",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129166",
+      "raw_sha256": null,
+      "raw_access_date": null,
+      "annotation_version_reported": "NA36; original annotation files absent locally",
+      "role": "historically_inspected_external",
+      "label_source_reported": "histological diagnosis"
+    }
+  }
+}

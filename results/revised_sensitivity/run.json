@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "protocol": {
+    "protocol": "retrospective_transductive_sensitivity_v2",
+    "input_setting": "historical_pooled_combat",
+    "classes": [
+      "ABMR",
+      "NR",
+      "TCMR"
+    ],
+    "seed": 42,
+    "outer_folds": 10,
+    "inner_folds": 3,
+    "primary_metric": "macro_f1",
+    "model_tie_break": [
+      "lasso",
+      "ridge",
+      "svm",
+      "random_forest",
+      "xgboost",
+      "mlp",
+      "tabpfn"
+    ],
+    "hyperparameter_tie_break": "first candidate in sklearn ParameterGrid order",
+    "review_budgets": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "historical_margin_threshold": 0.15,
+    "bootstrap_repetitions": 2000,
+    "calibration": "none; separate development-only calibration experiment pending"
+  },
+  "data_path": "C:\\Users\\USER\\Desktop\\TRACER-Transcriptomic-Rejection-Analysis-and-Classification-with-Explainable-Reasoning\\data\\GSE98320.csv",
+  "data_sha256": "1ed31d80e1cd8c5ed5021eb7d66d8e0abe8b8444b1d1b293e5402d9ee51ce518",
+  "config_sha256": "69900e5a34ed517d2ecf8eb9cfe7afd2f2c58fbd75cbfb01e5cc85d45102217c",
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.7.2",
+      "matplotlib": "3.10.8",
+      "tabpfn": null,
+      "xgboost": "3.1.3"
+    },
+    "source_sha256": {
+      "__init__.py": "0c01084a3595b118705b5e2a3803531a2a126ed5a2c1ebda7a162b650ee851db",
+      "audit.py": "641b907a3bd47eae0fbd6d5a4d65af3af3112b7183db3234db952b4fe2075ca1",
+      "cli.py": "aa14f77c9395f798bcada1fce830d5bd05aec59530a48710777b78e6ea7464dd",
+      "data.py": "3a983db30198d0f58082b9e0a0f3c521e5d07813d4c443b5f806f9b13a9b18e9",
+      "evaluation/__init__.py": "57d83461756aaaa2dbf2f7c2907e82469858d05c383f3252c2453ded1660393d",
+      "evaluation/benchmark.py": "7f698996eb73e9d9b56d1e62c45c7c97edd82014686054ae0bb7485d6d92ded2",
+      "evaluation/models.py": "4e1b56df2ad77c35698dd4be631d312188c17c8e91a7f9986b7e78ce3e4a1b5d",
+      "evaluation/splits.py": "e5570d631a829f1802743ed8507d3c962acbeb9a52bf5f7a677c88d145a5074c",
+      "explainability.py": "f9d2934006acb2394856e6818fb153bd2251ce649f26257a06a53aef0fc2816a",
+      "uncertainty/__init__.py": "4d6f2d1ab594fdc6ff7eca25f183053b7dfc8ea59394547a8a575ecd62136eca",
+      "uncertainty/metrics.py": "39d2c228a53fa679e2191ca84dc92379a627549dec55089038cb5e4fd7d4cd04"
+    }
+  },
+  "grouping": "sample; patient independence unresolved",
+  "models_requested": [
+    "ridge"
+  ],
+  "search_grids": {
+    "ridge": {
+      "model__C": [
+        0.01,
+        0.1,
+        1.0
+      ]
+    }
+  },
+  "selected_model": "ridge",
+  "selection_scope": "requested models only; pooled outer OOF macro-F1",
+  "claim_limit": "precomputed pooled ComBat; cannot establish inductive performance"
+}

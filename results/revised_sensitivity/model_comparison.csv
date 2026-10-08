@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,balanced_accuracy,folds_with_warnings
+ridge,0.9026248941574937,0.8627405063716864,0.8533763468133563,0
