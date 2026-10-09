@@ -1,0 +1,9 @@
+
+/data/corrected/*.rds
+@"
+
+/data/*series_matrix.txt
+/data/*series_matrix.txt.gz
+/data/*na36.annot.csv
+/data/corrected/*.rds
+"@ | Add-Content .gitignore
