@@ -1,0 +1,768 @@
+gene,gene_symbol,gene_description,mean_abs_shap
+51365,PLA1A,phospholipase A1 member A,0.7251204
+10578,GNLY,granulysin,0.44048187
+83888,FGFBP2,fibroblast growth factor binding protein 2,0.38938025
+10563,CXCL13,C-X-C motif chemokine ligand 13,0.3602328
+27299,ADAMDEC1,ADAM like decysin 1,0.3177107
+50964,SOST,sclerostin,0.26718634
+10538,BATF,basic leucine zipper ATF-like transcription factor,0.21539214
+3458,IFNG,interferon gamma,0.20965905
+51348,KLRF1,killer cell lectin like receptor F1,0.20163667
+55423,SIRPG,signal regulatory protein gamma,0.1880027
+117157,SH2D1B,SH2 domain containing 1B,0.16121045
+6351,CCL4,C-C motif chemokine ligand 4,0.121715024
+2791,GNG11,G protein subunit gamma 11,0.12076829
+914,CD2,CD2 molecule,0.117057905
+10663,CXCR6,C-X-C motif chemokine receptor 6,0.11509413
+926,CD8B,CD8 subunit beta,0.10052755
+1524,CX3CR1,C-X3-C motif chemokine receptor 1,0.0965946
+1003,CDH5,cadherin 5,0.09178082
+4818,NKG7,natural killer cell granule protein 7,0.07619727
+8837,CFLAR,CASP8 and FADD like apoptosis regulator,0.065180846
+7453,WARS1,tryptophanyl-tRNA synthetase 1,0.06491983
+7851,MALL,"mal, T cell differentiation protein like",0.06332451
+54538,ROBO4,roundabout guidance receptor 4,0.049238518
+4068,SH2D1A,SH2 domain containing 1A,0.04809153
+3558,IL2,interleukin 2,0.0451339
+383,ARG1,arginase 1,0.04442195
+6279,S100A8,S100 calcium binding protein A8,0.044147518
+7010,TEK,TEK receptor tyrosine kinase,0.04361869
+7128,TNFAIP3,TNF alpha induced protein 3,0.042185962
+211,ALAS1,5'-aminolevulinate synthase 1,0.041693166
+9437,NCR1,natural cytotoxicity triggering receptor 1,0.04075828
+2357,FPR1,formyl peptide receptor 1,0.039216243
+56833,SLAMF8,SLAM family member 8,0.03842541
+970,CD70,CD70 molecule,0.034653
+2990,GUSB,glucuronidase beta,0.032715395
+115362,GBP5,guanylate binding protein 5,0.031625878
+1393,CRHBP,corticotropin releasing hormone binding protein,0.031528156
+11126,CD160,CD160 molecule,0.03150521
+51311,TLR8,toll like receptor 8,0.031080827
+8744,TNFSF9,TNF superfamily member 9,0.030851575
+3604,TNFRSF9,TNF receptor superfamily member 9,0.030720932
+221472,FGD2,"FYVE, RhoGEF and PH domain containing 2",0.03070188
+3561,IL2RG,interleukin 2 receptor subunit gamma,0.030514024
+4321,MMP12,matrix metallopeptidase 12,0.029131401
+1514,CTSL,cathepsin L,0.027563442
+9308,CD83,CD83 molecule,0.026846694
+11006,LILRB4,leukocyte immunoglobulin like receptor B4,0.026207205
+6890,TAP1,"transporter 1, ATP binding cassette subfamily B member",0.025226451
+4155,MBP,myelin basic protein,0.025162404
+23780,APOL2,apolipoprotein L2,0.02494867
+3635,INPP5D,inositol polyphosphate-5-phosphatase D,0.024620276
+8320,EOMES,eomesodermin,0.024136802
+10320,IKZF1,IKAROS family zinc finger 1,0.024040297
+6772,STAT1,signal transducer and activator of transcription 1,0.023249703
+3479,IGF1,insulin like growth factor 1,0.022541761
+4868,NPHS1,"NPHS1 adhesion molecule, nephrin",0.02200145
+8542,APOL1,apolipoprotein L1,0.020832082
+55509,BATF3,basic leucine zipper ATF-like transcription factor 3,0.02073125
+3821,KLRC1,killer cell lectin like receptor C1,0.020658705
+143903,LAYN,layilin,0.020424468
+356,FASLG,Fas ligand,0.020141633
+9518,GDF15,growth differentiation factor 15,0.01985396
+6373,CXCL11,C-X-C motif chemokine ligand 11,0.01915455
+10148,EBI3,Epstein-Barr virus induced 3,0.018820956
+3574,IL7,interleukin 7,0.018780138
+10013,HDAC6,histone deacetylase 6,0.018241229
+6590,SLPI,secretory leukocyte peptidase inhibitor,0.018002266
+374918,IGFL1,IGF like family member 1,0.017680157
+596,BCL2,BCL2 apoptosis regulator,0.0173131
+3958,LGALS3,galectin 3,0.017062183
+1844,DUSP2,dual specificity phosphatase 2,0.01705898
+3371,TNC,tenascin C,0.017029123
+246778,IL27,interleukin 27,0.01690539
+3119,HLA-DQB1,"major histocompatibility complex, class II, DQ beta 1",0.016720535
+4055,LTBR,lymphotoxin beta receptor,0.016545527
+7543,ZFX,zinc finger protein X-linked,0.016507838
+1285,COL4A3,collagen type IV alpha 3 chain,0.016253706
+10461,MERTK,"MER proto-oncogene, tyrosine kinase",0.015765626
+7177,TPSAB1,tryptase alpha/beta 1,0.01537208
+1305,COL13A1,collagen type XIII alpha 1 chain,0.015364304
+28526,TRDC,T cell receptor delta constant,0.0147015955
+567,B2M,beta-2-microglobulin,0.014669474
+25976,TIPARP,TCDD inducible poly(ADP-ribose) polymerase,0.014570212
+2168,FABP1,fatty acid binding protein 1,0.014491892
+9173,IL33R,interleukin 33 receptor,0.014246303
+51176,LEF1,lymphoid enhancer binding factor 1,0.013871096
+10551,AGR2,"anterior gradient 2, protein disulphide isomerase family member",0.013870124
+2633,GBP1,guanylate binding protein 1,0.013830416
+25853,DCAF12,DDB1 and CUL4 associated factor 12,0.013817192
+1901,S1PR1,sphingosine-1-phosphate receptor 1,0.013759718
+397,ARHGDIB,Rho GDP dissociation inhibitor beta,0.013318275
+3592,IL12A,interleukin 12A,0.013191003
+115004,CGAS,cyclic GMP-AMP synthase,0.013179982
+116441,TM4SF18,transmembrane 4 L six family member 18,0.013128913
+2999,GZMH,granzyme H,0.012854606
+3429,IFI27,interferon alpha inducible protein 27,0.012699007
+8490,RGS5,regulator of G protein signaling 5,0.012530117
+2205,FCER1A,Fc epsilon receptor Ia,0.012520548
+313,AOAH,acyloxyacyl hydrolase,0.012518662
+26762,HAVCR1,hepatitis A virus cellular receptor 1,0.01251172
+941,CD80,CD80 molecule,0.012467813
+2146,EZH2,enhancer of zeste 2 polycomb repressive complex 2 subunit,0.012200418
+3075,CFH,complement factor H,0.012151567
+3824,KLRD1,killer cell lectin like receptor D1,0.012093711
+57619,SHROOM3,shroom family member 3,0.011704394
+6357,CCL13,C-C motif chemokine ligand 13,0.011537098
+925,CD8A,CD8 subunit alpha,0.011462389
+5551,PRF1,perforin 1,0.011407131
+966,CD59,CD59 molecule (CD59 blood group),0.011352155
+1493,CTLA4,cytotoxic T-lymphocyte associated protein 4,0.011257721
+387357,THEMIS,thymocyte selection associated,0.010844425
+7850,IL1R2,interleukin 1 receptor type 2,0.01018323
+4222,MEOX1,mesenchyme homeobox 1,0.010140059
+30009,TBX21,T-box transcription factor 21,0.010016567
+3373,HYAL1,hyaluronidase 1,0.010000204
+30845,EHD3,EH domain containing 3,0.009879643
+353219,KAAG1,kidney associated DCDC2 antisense RNA 1,0.009875346
+441168,CALHM6,calcium homeostasis modulator family member 6,0.00986118
+2597,GAPDH,glyceraldehyde-3-phosphate dehydrogenase,0.009762999
+6439,SFTPB,surfactant protein B,0.009273136
+4057,LTF,lactotransferrin,0.009251335
+4254,KITLG,KIT ligand,0.009229176
+3500,IGHG1,immunoglobulin heavy constant gamma 1 (G1m marker),0.008940363
+130733,TMEM178A,transmembrane protein 178A,0.008726542
+29110,TBK1,TANK binding kinase 1,0.008722487
+3480,IGF1R,insulin like growth factor 1 receptor,0.008603171
+28516,TRDV3,T cell receptor delta variable 3,0.008513231
+684,BST2,bone marrow stromal cell antigen 2,0.008400385
+2056,EPO,erythropoietin,0.008295744
+9771,RAPGEF5,Rap guanine nucleotide exchange factor 5,0.008288984
+5699,PSMB10,proteasome 20S subunit beta 10,0.00827223
+2615,LRRC32,leucine rich repeat containing 32,0.008053967
+4615,MYD88,MYD88 innate immune signal transduction adaptor,0.007989088
+8841,HDAC3,histone deacetylase 3,0.007962943
+4071,TM4SF1,transmembrane 4 L six family member 1,0.00794317
+3439,IFNA1,interferon alpha 1,0.007941569
+8530,CST7,cystatin F,0.007905352
+940,CD28,CD28 molecule,0.007853125
+5025,P2RX4,purinergic receptor P2X 4,0.007821516
+51744,CD244,CD244 molecule,0.007554629
+5629,PROX1,prospero homeobox 1,0.00754953
+729238,SFTPA2,surfactant protein A2,0.007528156
+4323,MMP14,matrix metallopeptidase 14,0.0075093005
+4036,LRP2,LDL receptor related protein 2,0.00746516
+915,CD3D,CD3 delta subunit of T-cell receptor complex,0.007449012
+5327,PLAT,"plasminogen activator, tissue type",0.0074257157
+1378,CR1,complement C3b/C4b receptor 1 (Knops blood group),0.007308356
+4261,CIITA,class II major histocompatibility complex transactivator,0.007129801
+6097,RORC,RAR related orphan receptor C,0.0070230467
+7412,VCAM1,vascular cell adhesion molecule 1,0.0070163584
+90,ACVR1,activin A receptor type 1,0.0069695082
+639,PRDM1,PR/SET domain 1,0.0068426956
+2206,MS4A2,membrane spanning 4-domains A2,0.0068093487
+240,ALOX5,arachidonate 5-lipoxygenase,0.0067978767
+10747,MASP2,MBL associated serine protease 2,0.0065894513
+1499,CTNNB1,catenin beta 1,0.006563056
+64123,ADGRL4,adhesion G protein-coupled receptor L4,0.006554713
+10068,IL18BP,interleukin 18 binding protein,0.0064688325
+597,BCL2A1,BCL2 related protein A1,0.0064282827
+3902,LAG3,lymphocyte activating 3,0.0063848584
+3606,IL18,interleukin 18,0.006278092
+54206,ERRFI1,ERBB receptor feedback inhibitor 1,0.006271893
+7422,VEGFA,vascular endothelial growth factor A,0.0062691034
+5473,PPBP,pro-platelet basic protein,0.006263097
+3662,IRF4,interferon regulatory factor 4,0.0061569517
+8740,TNFSF14,TNF superfamily member 14,0.0061179763
+3570,IL6R,interleukin 6 receptor,0.0060836324
+960,CD44,CD44 molecule (IN blood group),0.006058964
+5478,PPIA,peptidylprolyl isomerase A,0.0060521425
+57142,RTN4,reticulon 4,0.006016279
+114790,STK11IP,serine/threonine kinase 11 interacting protein,0.0059369253
+4853,NOTCH2,notch receptor 2,0.0059198905
+969,CD69,CD69 molecule,0.005811857
+1786,DNMT1,DNA methyltransferase 1,0.005767077
+2833,CXCR3,C-X-C motif chemokine receptor 3,0.0057579293
+4843,NOS2,nitric oxide synthase 2,0.005695872
+3560,IL2RB,interleukin 2 receptor subunit beta,0.0056923777
+155465,AGR3,"anterior gradient 3, protein disulphide isomerase family member",0.005661691
+952,CD38,CD38 molecule,0.0056287767
+3934,LCN2,lipocalin 2,0.005590518
+3806,KIR2DS1,"killer cell immunoglobulin like receptor, two Ig domains and short cytoplasmic tail 1",0.005557187
+5971,RELB,"RELB proto-oncogene, NF-kB subunit",0.00541893
+23,ABCF1,ATP binding cassette subfamily F member 1,0.005414666
+57381,RHOJ,ras homolog family member J,0.005345327
+3002,GZMB,granzyme B,0.0053254645
+54106,TLR9,toll like receptor 9,0.005301885
+84465,MEGF11,multiple EGF like domains 11,0.0052407417
+1521,CTSW,cathepsin W,0.0051876158
+54922,RASIP1,Ras interacting protein 1,0.0051718457
+641700,ECSCR,endothelial cell surface expressed chemotaxis and apoptosis regulator,0.0049693943
+2634,GBP2,guanylate binding protein 2,0.004934835
+183,AGT,angiotensinogen,0.0049196696
+6441,SFTPD,surfactant protein D,0.004907521
+359,AQP2,aquaporin 2,0.004866555
+5243,ABCB1,ATP binding cassette subfamily B member 1,0.00486593
+6283,S100A12,S100 calcium binding protein A12,0.0048637083
+718,C3,complement C3,0.0046912166
+1244,ABCC2,ATP binding cassette subfamily C member 2,0.004671832
+5300,PIN1,"peptidylprolyl cis/trans isomerase, NIMA-interacting 1",0.0046248375
+8115,TCL1A,TCL1 family AKT coactivator A,0.0046038805
+7045,TGFBI,transforming growth factor beta induced,0.0045621525
+841,CASP8,caspase 8,0.004544321
+80739,MPIG6B,megakaryocyte and platelet inhibitory receptor G6b,0.0045099314
+3077,HFE,homeostatic iron regulator,0.004485657
+9618,TRAF4,TNF receptor associated factor 4,0.004390888
+326,AIRE,autoimmune regulator,0.004330118
+58480,RHOU,ras homolog family member U,0.004259152
+6850,SYK,spleen associated tyrosine kinase,0.0042297123
+6280,S100A9,S100 calcium binding protein A9,0.0041720523
+4208,MEF2C,myocyte enhancer factor 2C,0.0041407966
+2212,FCGR2A,Fc gamma receptor IIa,0.004129864
+655,BMP7,bone morphogenetic protein 7,0.00412795
+3811,KIR3DL1,"killer cell immunoglobulin like receptor, three Ig domains and long cytoplasmic tail 1",0.0040878253
+115361,GBP4,guanylate binding protein 4,0.004028382
+384,ARG2,arginase 2,0.0039820196
+5800,PTPRO,protein tyrosine phosphatase receptor type O,0.0039776233
+3134,HLA-F,"major histocompatibility complex, class I, F",0.0039725956
+10437,IFI30,IFI30 lysosomal thiol reductase,0.00394472
+916,CD3E,CD3 epsilon subunit of T-cell receptor complex,0.0038827667
+558,AXL,AXL receptor tyrosine kinase,0.0038587037
+467,ATF3,activating transcription factor 3,0.0037785238
+1026,CDKN1A,cyclin dependent kinase inhibitor 1A,0.0037643972
+857,CAV1,caveolin 1,0.00374818
+6198,RPS6KB1,ribosomal protein S6 kinase B1,0.0037343742
+54210,TREM1,triggering receptor expressed on myeloid cells 1,0.0036986386
+3001,GZMA,granzyme A,0.0036820755
+151888,BTLA,B and T lymphocyte associated,0.0036728953
+959,CD40LG,CD40 ligand,0.0035544804
+83595,SOX7,SRY-box transcription factor 7,0.0034921193
+9332,CD163,CD163 molecule,0.0034897255
+3856,KRT8,keratin 8,0.0034569101
+3627,CXCL10,C-X-C motif chemokine ligand 10,0.0033694713
+1282,COL4A1,collagen type IV alpha 1 chain,0.0033431463
+912,CD1D,CD1d molecule,0.0033238179
+10268,RAMP3,receptor activity modifying protein 3,0.0033207417
+652,BMP4,bone morphogenetic protein 4,0.0033189664
+2214,FCGR3A,Fc gamma receptor IIIa,0.003286879
+26191,PTPN22,protein tyrosine phosphatase non-receptor type 22,0.0032476801
+4282,MIF,macrophage migration inhibitory factor,0.0032310514
+51338,MS4A4A,membrane spanning 4-domains A4A,0.003165072
+4175,MCM6,minichromosome maintenance complex component 6,0.0031340164
+3717,JAK2,Janus kinase 2,0.0031163287
+5720,PSME1,proteasome activator subunit 1,0.0031151741
+7424,VEGFC,vascular endothelial growth factor C,0.003101314
+3501,IGHG2,immunoglobulin heavy constant gamma 2 (G2m marker),0.0030563448
+50616,IL22,interleukin 22,0.003031098
+5648,MASP1,MBL associated serine protease 1,0.0029792753
+10769,PLK2,polo like kinase 2,0.0029755256
+3115,HLA-DPB1,"major histocompatibility complex, class II, DP beta 1",0.0029753514
+201633,TIGIT,T cell immunoreceptor with Ig and ITIM domains,0.0029558577
+650,BMP2,bone morphogenetic protein 2,0.0029121554
+7450,VWF,von Willebrand factor,0.0029094634
+6648,SOD2,superoxide dismutase 2,0.0028951196
+837,CASP4,caspase 4,0.0028736386
+7172,TPMT,thiopurine S-methyltransferase,0.002858145
+3576,CXCL8,C-X-C motif chemokine ligand 8,0.0028501272
+1286,COL4A4,collagen type IV alpha 4 chain,0.0028495512
+3595,IL12RB2,interleukin 12 receptor subunit beta 2,0.0028373795
+930,CD19,CD19 molecule,0.0028137183
+1958,EGR1,early growth response 1,0.0028014919
+355,FAS,Fas cell surface death receptor,0.0027920164
+7098,TLR3,toll like receptor 3,0.0027892902
+56654,NPDC1,"neural proliferation, differentiation and control 1",0.0027479925
+23765,IL17RA,interleukin 17 receptor A,0.0027133639
+163732,CITED4,Cbp/p300 interacting transactivator with ED-rich tail 4,0.0026567606
+3615,IMPDH2,inosine monophosphate dehydrogenase 2,0.0026484642
+284996,RNF149,ring finger protein 149,0.0026281744
+100528032,KLRC4-KLRK1,KLRC4-KLRK1 readthrough,0.0025969828
+4609,MYC,"MYC proto-oncogene, bHLH transcription factor",0.0025799025
+19,ABCA1,ATP binding cassette subfamily A member 1,0.0025487172
+3484,IGFBP1,insulin like growth factor binding protein 1,0.0025146876
+3572,IL6ST,interleukin 6 cytokine family signal transducer,0.0024955207
+1432,MAPK14,mitogen-activated protein kinase 14,0.0024896152
+8832,CD84,CD84 molecule,0.0024871626
+7132,TNFRSF1A,TNF receptor superfamily member 1A,0.002472688
+6367,CCL22,C-C motif chemokine ligand 22,0.0024630027
+1084,CEACAM3,CEA cell adhesion molecule 3,0.0024488633
+7189,TRAF6,TNF receptor associated factor 6,0.0024288364
+2826,CCR10,C-C motif chemokine receptor 10,0.0024057166
+4772,NFATC1,nuclear factor of activated T cells 1,0.0024050947
+6349,CCL3L1,C-C motif chemokine ligand 3 like 1,0.002402393
+5294,PIK3CG,"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit gamma",0.002395073
+7940,LST1,leukocyte specific transcript 1,0.0023944948
+256987,SERINC5,serine incorporator 5,0.002359362
+114836,SLAMF6,SLAM family member 6,0.0023521206
+6556,SLC11A1,solute carrier family 11 member 1,0.0023215644
+168667,BMPER,BMP binding endothelial regulator,0.0022951644
+3553,IL1B,interleukin 1 beta,0.0022913625
+3251,HPRT1,hypoxanthine phosphoribosyltransferase 1,0.0022892493
+6376,CX3CL1,C-X3-C motif chemokine ligand 1,0.002270369
+6503,SLA,Src like adaptor,0.00225618
+5966,REL,"REL proto-oncogene, NF-kB subunit",0.0022470339
+12,SERPINA3,serpin family A member 3,0.0022410736
+643,CXCR5,C-X-C motif chemokine receptor 5,0.0022391165
+80381,CD276,CD276 molecule,0.0022355374
+640,BLK,"BLK proto-oncogene, Src family tyrosine kinase",0.0022166877
+54873,PALMD,palmdelphin,0.0022079446
+22807,IKZF2,IKAROS family zinc finger 2,0.002148089
+3003,GZMK,granzyme K,0.0021428934
+2215,FCGR3B,Fc gamma receptor IIIb,0.0021193381
+1234,CCR5,C-C motif chemokine receptor 5,0.0021098175
+7133,TNFRSF1B,TNF receptor superfamily member 1B,0.002108791
+834,CASP1,caspase 1,0.0020777439
+8061,FOSL1,"FOS like 1, AP-1 transcription factor subunit",0.0020664257
+7100,TLR5,toll like receptor 5,0.0020419687
+6714,SRC,"SRC proto-oncogene, non-receptor tyrosine kinase",0.002006372
+64332,NFKBIZ,NFKB inhibitor zeta,0.0019869814
+5918,RARRES1,retinoic acid receptor responder 1,0.0019710565
+4179,CD46,CD46 molecule,0.0019664243
+10010,TANK,TRAF family member associated NFKB activator,0.001954886
+1230,CCR1,C-C motif chemokine receptor 1,0.0019376429
+59067,IL21,interleukin 21,0.0019314153
+3566,IL4R,interleukin 4 receptor,0.0019301932
+81671,VMP1,vacuole membrane protein 1,0.001929918
+7040,TGFB1,transforming growth factor beta 1,0.0019173205
+3482,IGF2R,insulin like growth factor 2 receptor,0.0019166317
+3384,ICAM2,intercellular adhesion molecule 2,0.0018933762
+7056,THBD,thrombomodulin,0.0018899353
+58475,MS4A7,membrane spanning 4-domains A7,0.0018752812
+2280,FKBP1A,FKBP prolyl isomerase 1A,0.0018751057
+3569,IL6,interleukin 6,0.0018249361
+6935,ZEB1,zinc finger E-box binding homeobox 1,0.0018196057
+9466,IL27RA,interleukin 27 receptor subunit alpha,0.0018139723
+1462,VCAN,versican,0.0018013337
+3594,IL12RB1,interleukin 12 receptor subunit beta 1,0.0017972426
+917,CD3G,CD3 gamma subunit of T-cell receptor complex,0.0017554144
+8644,AKR1C3,aldo-keto reductase family 1 member C3,0.0017494545
+3135,HLA-G,"major histocompatibility complex, class I, G",0.0017365426
+51561,IL23A,interleukin 23 subunit alpha,0.0017313089
+51056,LAP3,leucine aminopeptidase 3,0.0016755087
+3514,IGKC,immunoglobulin kappa constant,0.0016266607
+710,SERPING1,serpin family G member 1,0.0016246043
+965,CD58,CD58 molecule,0.0016233114
+3694,ITGB6,integrin subunit beta 6,0.0016168008
+5721,PSME2,proteasome activator subunit 2,0.0016041206
+3626,INHBC,inhibin subunit beta C,0.0015960475
+101,ADAM8,ADAM metallopeptidase domain 8,0.0015816878
+4094,MAF,MAF bZIP transcription factor,0.0015560578
+8638,OASL,2'-5'-oligoadenylate synthetase like,0.0015548754
+3937,LCP2,lymphocyte cytosolic protein 2,0.0015254725
+627,BDNF,brain derived neurotrophic factor,0.0015106117
+50489,CD207,CD207 molecule,0.0015031535
+55051,NRDE2,"NRDE-2, necessary for RNA interference, domain containing",0.0014927716
+4773,NFATC2,nuclear factor of activated T cells 2,0.0014822541
+598,BCL2L1,BCL2 like 1,0.001472007
+6095,RORA,RAR related orphan receptor A,0.0014612159
+5328,PLAU,"plasminogen activator, urokinase",0.0014567334
+374,AREG,amphiregulin,0.0014509562
+919,CD247,CD247 molecule,0.0014155848
+944,TNFSF8,TNF superfamily member 8,0.0014082207
+79368,FCRL2,Fc receptor like 2,0.0013930334
+3557,IL1RN,interleukin 1 receptor antagonist,0.0013921256
+3575,IL7R,interleukin 7 receptor,0.0013919391
+4878,NPPA,natriuretic peptide A,0.0013853704
+409,ARRB2,arrestin beta 2,0.0013828201
+9021,SOCS3,suppressor of cytokine signaling 3,0.0013752027
+5970,RELA,"RELA proto-oncogene, NF-kB subunit",0.0013684857
+22900,CARD8,caspase recruitment domain family member 8,0.001362898
+246,ALOX15,arachidonate 15-lipoxygenase,0.0013591406
+5696,PSMB8,proteasome 20S subunit beta 8,0.0013313985
+729230,CCR2,C-C motif chemokine receptor 2,0.0013262819
+10225,CD96,CD96 molecule,0.0013210684
+3791,KDR,kinase insert domain receptor,0.0013148222
+3133,HLA-E,"major histocompatibility complex, class I, E",0.0012870465
+7314,UBB,ubiquitin B,0.0012779046
+920,CD4,CD4 molecule,0.0012585004
+3687,ITGAX,integrin subunit alpha X,0.0012458652
+100507436,MICA,MHC class I polypeptide-related sequence A,0.0012358289
+4582,MUC1,"mucin 1, cell surface associated",0.0012191916
+301,ANXA1,annexin A1,0.0012142509
+658,BMPR1B,bone morphogenetic protein receptor type 1B,0.0012115312
+3903,LAIR1,leukocyte associated immunoglobulin like receptor 1,0.0011948958
+1233,CCR4,C-C motif chemokine receptor 4,0.0011865617
+4277,MICB,MHC class I polypeptide-related sequence B,0.0011840556
+28568,TRBV19,T cell receptor beta variable 19,0.0011721229
+3605,IL17A,interleukin 17A,0.0011546878
+1440,CSF3,colony stimulating factor 3,0.0011484362
+7046,TGFBR1,transforming growth factor beta receptor 1,0.0011389734
+1232,CCR3,C-C motif chemokine receptor 3,0.0011364989
+3603,IL16,interleukin 16,0.0011359741
+64115,VSIR,V-set immunoregulatory receptor,0.0011104393
+6363,CCL19,C-C motif chemokine ligand 19,0.0011080917
+2213,FCGR2B,Fc gamma receptor IIb,0.0010984133
+170482,CLEC4C,C-type lectin domain family 4 member C,0.0010968301
+3109,HLA-DMB,"major histocompatibility complex, class II, DM beta",0.0010893124
+1240,CMKLR1,chemerin chemokine-like receptor 1,0.0010553374
+3932,LCK,"LCK proto-oncogene, Src family tyrosine kinase",0.0010502866
+23643,LY96,lymphocyte antigen 96,0.0010382329
+3813,KIR3DS1,"killer cell immunoglobulin like receptor, three Ig domains and short cytoplasmic tail 1",0.001028553
+1956,EGFR,epidermal growth factor receptor,0.0010243445
+5329,PLAUR,"plasminogen activator, urokinase receptor",0.0009890326
+6582,SLC22A2,solute carrier family 22 member 2,0.0009871968
+55540,IL17RB,interleukin 17 receptor B,0.0009862501
+924,CD7,CD7 molecule,0.0009770318
+10365,KLF2,KLF transcription factor 2,0.0009699571
+7037,TFRC,transferrin receptor,0.00096971996
+719,C3AR1,complement C3a receptor 1,0.00096954673
+1441,CSF3R,colony stimulating factor 3 receptor,0.00096562185
+3507,IGHM,immunoglobulin heavy constant mu,0.0009654283
+51278,IER5,immediate early response 5,0.0009557148
+6300,MAPK12,mitogen-activated protein kinase 12,0.00094129506
+3320,HSP90AA1,heat shock protein 90 alpha family class A member 1,0.0009382413
+2078,ERG,ETS transcription factor ERG,0.0009295202
+3815,KIT,"KIT proto-oncogene, receptor tyrosine kinase",0.0009271554
+29760,BLNK,B cell linker,0.0009048387
+3949,LDLR,low density lipoprotein receptor,0.00090273644
+57379,AICDA,activation induced cytidine deaminase,0.0008995448
+7042,TGFB2,transforming growth factor beta 2,0.0008976164
+6440,SFTPC,surfactant protein C,0.00089449977
+921,CD5,CD5 molecule,0.00089413446
+4600,MX2,MX dynamin like GTPase 2,0.0008932748
+10345,TRDN,triadin,0.0008757801
+4790,NFKB1,nuclear factor kappa B subunit 1,0.00086808176
+7369,UMOD,uromodulin,0.0008584428
+3565,IL4,interleukin 4,0.000850397
+5133,PDCD1,programmed cell death 1,0.0008392296
+7293,TNFRSF4,TNF receptor superfamily member 4,0.0008252144
+7903,ST8SIA4,"ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 4",0.00081925484
+81575,APOLD1,apolipoprotein L domain containing 1,0.0008176688
+177,AGER,advanced glycosylation end-product specific receptor,0.0008105302
+4792,NFKBIA,NFKB inhibitor alpha,0.00080906984
+50507,NOX4,NADPH oxidase 4,0.0008022711
+713,C1QB,complement C1q B chain,0.00078175816
+5054,SERPINE1,serpin family E member 1,0.0007504478
+2308,FOXO1,forkhead box O1,0.00074474607
+602,BCL3,BCL3 transcription coactivator,0.00074087555
+3802,KIR2DL1,"killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 1",0.00073923165
+10410,IFITM3,interferon induced transmembrane protein 3,0.0007321395
+5817,PVR,PVR cell adhesion molecule,0.0007094658
+5806,PTX3,pentraxin 3,0.00068798376
+9104,RGN,regucalcin,0.00068604137
+400916,CHCHD10,coiled-coil-helix-coiled-coil-helix domain containing 10,0.0006839626
+6364,CCL20,C-C motif chemokine ligand 20,0.00066399865
+6908,TBP,TATA-box binding protein,0.0006622868
+5778,PTPN7,protein tyrosine phosphatase non-receptor type 7,0.0006622726
+10288,LILRB2,leukocyte immunoglobulin like receptor B2,0.00066085183
+3614,IMPDH1,inosine monophosphate dehydrogenase 1,0.0006541215
+4846,NOS3,nitric oxide synthase 3,0.00064342754
+57799,RAB40C,"RAB40C, member RAS oncogene family",0.00063911814
+1012,CDH13,cadherin 13,0.0006191686
+3552,IL1A,interleukin 1 alpha,0.00060913875
+727,C5,complement C5,0.0006011922
+5175,PECAM1,platelet and endothelial cell adhesion molecule 1,0.00059768994
+8784,TNFRSF18,TNF receptor superfamily member 18,0.00059211446
+4684,NCAM1,neural cell adhesion molecule 1,0.0005855171
+1287,COL4A5,collagen type IV alpha 5 chain,0.0005099266
+5251,PHEX,phosphate regulating endopeptidase X-linked,0.000509507
+9051,PSTPIP1,proline-serine-threonine phosphatase interacting protein 1,0.0005056688
+6927,HNF1A,HNF1 homeobox A,0.0004667096
+5196,PF4,platelet factor 4,0.00045000057
+1896,EDA,ectodysplasin A,0.0004457582
+23569,PADI4,peptidyl arginine deiminase 4,0.00041174324
+7033,TFF3,trefoil factor 3,0.00038926268
+2534,FYN,"FYN proto-oncogene, Src family tyrosine kinase",0.00036325768
+3434,IFIT1,interferon induced protein with tetratricopeptide repeats 1,0.0003099105
+6366,CCL21,C-C motif chemokine ligand 21,0.00028929696
+29950,SERTAD1,SERTA domain containing 1,0.00025934356
+1071,CETP,cholesteryl ester transfer protein,0.000213411
+220972,MARCHF8,membrane associated ring-CH-type finger 8,0.00020295681
+79760,GEMIN7,gem nuclear organelle associated protein 7,0.000201846
+9834,FAM30A,family with sequence similarity 30 member A,0.0
+10346,TRIM22,tripartite motif containing 22,0.0
+10392,NOD1,nucleotide binding oligomerization domain containing 1,0.0
+10398,MYL9,myosin light chain 9,0.0
+10409,BASP1,brain abundant membrane attached signal protein 1,0.0
+10018,BCL2L11,BCL2 like 11,0.0
+968,CD68,CD68 molecule,0.0
+100133941,CD24,CD24 molecule,0.0
+971,CD72,CD72 molecule,0.0
+972,CD74,CD74 molecule,0.0
+1435,CSF1,colony stimulating factor 1,0.0
+5595,MAPK3,mitogen-activated protein kinase 3,0.0
+5599,MAPK8,mitogen-activated protein kinase 8,0.0
+5293,PIK3CD,"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit delta",0.0
+5079,PAX5,paired box 5,0.0
+50852,TRAT1,T cell receptor associated transmembrane adaptor 1,0.0
+4602,MYB,"MYB proto-oncogene, transcription factor",0.0
+4603,MYBL1,MYB proto-oncogene like 1,0.0
+4851,NOTCH1,notch receptor 1,0.0
+4879,NPPB,natriuretic peptide B,0.0
+4946,OAZ1,ornithine decarboxylase antizyme 1,0.0
+4837,NNMT,nicotinamide N-methyltransferase,0.0
+4233,MET,"MET proto-oncogene, receptor tyrosine kinase",0.0
+116835,HSPA12B,heat shock protein family A (Hsp70) member 12B,0.0
+118932,ANKRD22,ankyrin repeat domain 22,0.0
+5368,PNOC,prepronociceptin,0.0
+54014,BRWD1,bromodomain and WD repeat domain containing 1,0.0
+5698,PSMB9,proteasome 20S subunit beta 9,0.0
+5734,PTGER4,prostaglandin E receptor 4,0.0
+54739,XAF1,XIAP associated factor 1,0.0
+4087,SMAD2,SMAD family member 2,0.0
+4088,SMAD3,SMAD family member 3,0.0
+4089,SMAD4,SMAD family member 4,0.0
+472,ATM,ATM serine/threonine kinase,0.0
+4783,NFIL3,"nuclear factor, interleukin 3 regulated",0.0
+4791,NFKB2,nuclear factor kappa B subunit 2,0.0
+5530,PPP3CA,protein phosphatase 3 catalytic subunit alpha,0.0
+55340,GIMAP5,"GTPase, IMAP family member 5",0.0
+57823,SLAMF7,SLAM family member 7,0.0
+5788,PTPRC,protein tyrosine phosphatase receptor type C,0.0
+581,BAX,"BCL2 associated X, apoptosis regulator",0.0
+58191,CXCL16,C-X-C motif chemokine ligand 16,0.0
+5600,MAPK11,mitogen-activated protein kinase 11,0.0
+5603,MAPK13,mitogen-activated protein kinase 13,0.0
+3916,LAMP1,lysosome associated membrane protein 1,0.0
+4283,CXCL9,C-X-C motif chemokine ligand 9,0.0
+4287,ATXN3,ataxin 3,0.0
+4311,MME,membrane metalloendopeptidase,0.0
+4318,MMP9,matrix metallopeptidase 9,0.0
+4360,MRC1,mannose receptor C-type 1,0.0
+4502,MT2A,metallothionein 2A,0.0
+4599,MX1,MX dynamin like GTPase 1,0.0
+3804,KIR2DL3,"killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 3",0.0
+3812,KIR3DL2,"killer cell immunoglobulin like receptor, three Ig domains and long cytoplasmic tail 2",0.0
+4090,SMAD5,SMAD family member 5,0.0
+4162,MCAM,melanoma cell adhesion molecule,0.0
+4214,MAP3K1,mitogen-activated protein kinase kinase kinase 1,0.0
+5663,PSEN1,presenilin 1,0.0
+59307,SIGIRR,single Ig and TIR domain containing,0.0
+5743,PTGS2,prostaglandin-endoperoxide synthase 2,0.0
+3676,ITGA4,integrin subunit alpha 4,0.0
+3684,ITGAM,integrin subunit alpha M,0.0
+3689,ITGB2,integrin subunit beta 2,0.0
+3716,JAK1,Janus kinase 1,0.0
+3976,LIF,LIF interleukin 6 family cytokine,0.0
+4015,LOX,lysyl oxidase,0.0
+4049,LTA,lymphotoxin alpha,0.0
+4050,LTB,lymphotoxin beta,0.0
+57493,HEG1,heart development protein with EGF like domains 1,0.0
+5771,PTPN2,protein tyrosine phosphatase non-receptor type 2,0.0
+5777,PTPN6,protein tyrosine phosphatase non-receptor type 6,0.0
+6256,RXRA,retinoid X receptor alpha,0.0
+6285,S100B,S100 calcium binding protein B,0.0
+629,CFB,complement factor B,0.0
+5894,RAF1,"Raf-1 proto-oncogene, serine/threonine kinase",0.0
+3620,IDO1,"indoleamine 2,3-dioxygenase 1",0.0
+3820,KLRB1,killer cell lectin like receptor B1,0.0
+3880,KRT19,keratin 19,0.0
+3664,IRF6,interferon regulatory factor 6,0.0
+3665,IRF7,interferon regulatory factor 7,0.0
+3667,IRS1,insulin receptor substrate 1,0.0
+3669,ISG20,interferon stimulated exonuclease gene 20,0.0
+5897,RAG2,recombination activating 2,0.0
+59,ACTA2,"actin alpha 2, smooth muscle",0.0
+5920,PLAAT4,phospholipase A and acyltransferase 4,0.0
+59271,EVA1C,eva-1 homolog C,0.0
+10859,LILRB1,leukocyte immunoglobulin like receptor B1,0.0
+10894,LYVE1,lymphatic vessel endothelial hyaluronan receptor 1,0.0
+6375,XCL1,X-C motif chemokine ligand 1,0.0
+6382,SDC1,syndecan 1,0.0
+604,BCL6,BCL6 transcription repressor,0.0
+358,AQP1,aquaporin 1 (Colton blood group),0.0
+3586,IL10,interleukin 10,0.0
+3587,IL10RA,interleukin 10 receptor subunit alpha,0.0
+3588,IL10RB,interleukin 10 receptor subunit beta,0.0
+3718,JAK3,Janus kinase 3,0.0
+3725,JUN,"Jun proto-oncogene, AP-1 transcription factor subunit",0.0
+3732,CD82,CD82 molecule,0.0
+3596,IL13,interleukin 13,0.0
+3600,IL15,interleukin 15,0.0
+6059,ABCE1,ATP binding cassette subfamily E member 1,0.0
+608,TNFRSF17,TNF receptor superfamily member 17,0.0
+6143,RPL19,ribosomal protein L19,0.0
+6194,RPS6,ribosomal protein S6,0.0
+6347,CCL2,C-C motif chemokine ligand 2,0.0
+6352,CCL5,C-C motif chemokine ligand 5,0.0
+6359,CCL15,C-C motif chemokine ligand 15,0.0
+6362,CCL18,C-C motif chemokine ligand 18,0.0
+3554,IL1R1,interleukin 1 receptor type 1,0.0
+3556,IL1RAP,interleukin 1 receptor accessory protein,0.0
+3559,IL2RA,interleukin 2 receptor subunit alpha,0.0
+3659,IRF1,interferon regulatory factor 1,0.0
+3567,IL5,interleukin 5,0.0
+6374,CXCL5,C-X-C motif chemokine ligand 5,0.0
+10581,IFITM2,interferon induced transmembrane protein 2,0.0
+10630,PDPN,podoplanin,0.0
+6387,CXCL12,C-X-C motif chemokine ligand 12,0.0
+6389,SDHA,succinate dehydrogenase complex flavoprotein subunit A,0.0
+6401,SELE,selectin E,0.0
+6402,SELL,selectin L,0.0
+6403,SELP,selectin P,0.0
+6404,SELPLG,selectin P ligand,0.0
+3493,IGHA1,immunoglobulin heavy constant alpha 1,0.0
+150372,NFAM1,NFAT activating protein with ITAM motif 1,0.0
+1235,CCR6,C-C motif chemokine receptor 6,0.0
+1236,CCR7,C-C motif chemokine receptor 7,0.0
+3593,IL12B,interleukin 12B,0.0
+3537,IGLC1,immunoglobulin lambda constant 1,0.0
+3551,IKBKB,inhibitor of nuclear factor kappa B kinase subunit beta,0.0
+3502,IGHG3,immunoglobulin heavy constant gamma 3 (G3m marker),0.0
+3146,HMGB1,high mobility group box 1,0.0
+3454,IFNAR1,interferon alpha and beta receptor subunit 1,0.0
+3455,IFNAR2,interferon alpha and beta receptor subunit 2,0.0
+3459,IFNGR1,interferon gamma receptor 1,0.0
+3460,IFNGR2,interferon gamma receptor 2,0.0
+348,APOE,apolipoprotein E,0.0
+64127,NOD2,nucleotide binding oligomerization domain containing 2,0.0
+64231,MS4A6A,membrane spanning 4-domains A6A,0.0
+6497,SKI,SKI proto-oncogene,0.0
+6521,SLC4A1,solute carrier family 4 member 1 (Diego blood group),0.0
+654,BMP6,bone morphogenetic protein 6,0.0
+6559,SLC12A3,solute carrier family 12 member 3,0.0
+657,BMPR1A,bone morphogenetic protein receptor type 1A,0.0
+6597,SMARCA4,SWI/SNF related BAF chromatin remodeling complex subunit ATPase 4,0.0
+7050,TGIF1,TGFB induced factor homeobox 1,0.0
+6672,SP100,SP100 nuclear body protein,0.0
+6689,SPIB,Spi-B transcription factor,0.0
+6764,DENND2B,DENN domain containing 2B,0.0
+6774,STAT3,signal transducer and activator of transcription 3,0.0
+6775,STAT4,signal transducer and activator of transcription 4,0.0
+6776,STAT5A,signal transducer and activator of transcription 5A,0.0
+3394,IRF8,interferon regulatory factor 8,0.0
+3426,CFI,complement factor I,0.0
+3091,HIF1A,hypoxia inducible factor 1 subunit alpha,0.0
+3099,HK2,hexokinase 2,0.0
+3105,HLA-A,"major histocompatibility complex, class I, A",0.0
+1277,COL1A1,collagen type I alpha 1 chain,0.0
+1281,COL3A1,collagen type III alpha 1 chain,0.0
+10166,SLC25A15,solute carrier family 25 member 15,0.0
+135,ADORA2A,adenosine A2a receptor,0.0
+6777,STAT5B,signal transducer and activator of transcription 5B,0.0
+6778,STAT6,signal transducer and activator of transcription 6,0.0
+6846,XCL2,X-C motif chemokine ligand 2,0.0
+6891,TAP2,"transporter 2, ATP binding cassette subfamily B member",0.0
+7157,TP53,tumor protein p53,0.0
+716,C1S,complement C1s,0.0
+6892,TAPBP,TAP binding protein,0.0
+10219,KLRG1,killer cell lectin like receptor G1,0.0
+6932,TCF7,transcription factor 7,0.0
+695,BTK,Bruton tyrosine kinase,0.0
+10221,TRIB1,tribbles pseudokinase 1,0.0
+3125,HLA-DRB3,"major histocompatibility complex, class II, DR beta 3",0.0
+2920,CXCL2,C-X-C motif chemokine ligand 2,0.0
+29851,ICOS,inducible T cell costimulator,0.0
+3164,NR4A1,nuclear receptor subfamily 4 group A member 1,0.0
+3290,HSD11B1,hydroxysteroid 11-beta dehydrogenase 1,0.0
+330,BIRC3,baculoviral IAP repeat containing 3,0.0
+3383,ICAM1,intercellular adhesion molecule 1,0.0
+7048,TGFBR2,transforming growth factor beta receptor 2,0.0
+735,C9,complement C9,0.0
+7356,SCGB1A1,secretoglobin family 1A member 1,0.0
+7057,THBS1,thrombospondin 1,0.0
+7076,TIMP1,TIMP metallopeptidase inhibitor 1,0.0
+7097,TLR2,toll like receptor 2,0.0
+7099,TLR4,toll like receptor 4,0.0
+30835,CD209,CD209 molecule,0.0
+27063,ANKRD1,ankyrin repeat domain 1,0.0
+27087,B3GAT1,"beta-1,3-glucuronyltransferase 1",0.0
+3106,HLA-B,"major histocompatibility complex, class I, B",0.0
+3107,HLA-C,"major histocompatibility complex, class I, C",0.0
+3108,HLA-DMA,"major histocompatibility complex, class II, DM alpha",0.0
+3113,HLA-DPA1,"major histocompatibility complex, class II, DP alpha 1",0.0
+3117,HLA-DQA1,"major histocompatibility complex, class II, DQ alpha 1",0.0
+3122,HLA-DRA,"major histocompatibility complex, class II, DR alpha",0.0
+3123,HLA-DRB1,"major histocompatibility complex, class II, DR beta 1",0.0
+712,C1QA,complement C1q A chain,0.0
+7124,TNF,tumor necrosis factor,0.0
+7130,TNFAIP6,TNF alpha induced protein 6,0.0
+7852,CXCR4,C-X-C motif chemokine receptor 4,0.0
+79009,DDX50,DExD-box helicase 50,0.0
+9182,RASSF9,Ras association domain family member 9,0.0
+2532,ACKR1,atypical chemokine receptor 1 (Duffy blood group),0.0
+923,CD6,CD6 molecule,0.0
+2537,IFI6,interferon alpha inducible protein 6,0.0
+2539,G6PD,glucose-6-phosphate dehydrogenase,0.0
+929,CD14,CD14 molecule,0.0
+3067,HDC,histidine decarboxylase,0.0
+2322,FLT3,fms related receptor tyrosine kinase 3,0.0
+23308,ICOSLG,inducible T cell costimulator ligand,0.0
+2335,FN1,fibronectin 1,0.0
+2353,FOS,"Fos proto-oncogene, AP-1 transcription factor subunit",0.0
+28602,TRBV6-5,T cell receptor beta variable 6-5,0.0
+28639,TRBC1,T cell receptor beta constant 1,0.0
+29126,CD274,CD274 molecule,0.0
+2919,CXCL1,C-X-C motif chemokine ligand 1,0.0
+728,C5AR1,complement C5a receptor 1,0.0
+7292,TNFSF4,TNF superfamily member 4,0.0
+7297,TYK2,tyrosine kinase 2,0.0
+81848,SPRY4,sprouty RTK signaling antagonist 4,0.0
+2207,FCER1G,Fc epsilon receptor Ig,0.0
+2209,FCGR1A,Fc gamma receptor Ia,0.0
+931,MS4A1,membrane spanning 4-domains A1,0.0
+25939,SAMHD1,SAM and HD domain containing deoxynucleoside triphosphate triphosphohydrolase 1,0.0
+26000,TBC1D10B,TBC1 domain family member 10B,0.0
+975,CD81,CD81 molecule,0.0
+26468,LHX6,LIM homeobox 6,0.0
+7483,WNT9A,Wnt family member 9A,0.0
+7494,XBP1,X-box binding protein 1,0.0
+7535,ZAP70,zeta chain of T cell receptor associated protein kinase 70,0.0
+7827,NPHS2,"NPHS2 stomatin family member, podocin",0.0
+7832,BTG2,BTG anti-proliferation factor 2,0.0
+84868,HAVCR2,hepatitis A virus cellular receptor 2,0.0
+84969,TOX2,TOX high mobility group box family member 2,0.0
+8517,IKBKG,inhibitor of nuclear factor kappa B kinase regulatory subunit gamma,0.0
+8519,IFITM1,interferon induced transmembrane protein 1,0.0
+942,CD86,CD86 molecule,0.0
+196,AHR,aryl hydrocarbon receptor,0.0
+2014,EMP3,epithelial membrane protein 3 (MAM blood group),0.0
+2022,ENG,endoglin,0.0
+973,CD79A,CD79a molecule,0.0
+24147,FJX1,four-jointed box kinase 1,0.0
+2475,MTOR,mechanistic target of rapamycin kinase,0.0
+2204,FCAR,Fc alpha receptor,0.0
+79812,MMRN2,multimerin 2,0.0
+80380,PDCD1LG2,programmed cell death 1 ligand 2,0.0
+80704,SLC19A3,solute carrier family 19 member 3,0.0
+8743,TNFSF10,TNF superfamily member 10,0.0
+8764,TNFRSF14,TNF receptor superfamily member 14,0.0
+8772,FADD,Fas associated via death domain,0.0
+8778,SIGLEC5,sialic acid binding Ig like lectin 5,0.0
+939,CD27,CD27 molecule,0.0
+8807,IL18RAP,interleukin 18 receptor accessory protein,0.0
+836,CASP3,caspase 3,0.0
+1604,CD55,CD55 molecule (Cromer blood group),0.0
+1672,DEFB1,defensin beta 1,0.0
+224,ALDH3A2,aldehyde dehydrogenase 3 family member A2,0.0
+22914,KLRK1,killer cell lectin like receptor K1,0.0
+1915,EEF1A1,eukaryotic translation elongation factor 1 alpha 1,0.0
+84166,NLRC5,NLR family CARD domain containing 5,0.0
+84818,IL17RC,interleukin 17 receptor C,0.0
+8482,SEMA7A,semaphorin 7A (JohnMiltonHagen blood group),0.0
+90293,KLHL13,kelch like family member 13,0.0
+8995,TNFSF18,TNF superfamily member 18,0.0
+90865,IL33,interleukin 33,0.0
+9172,MYOM2,myomesin 2,0.0
+2625,GATA3,GATA binding protein 3,0.0
+1439,CSF2RB,colony stimulating factor 2 receptor subunit beta,0.0
+149233,IL23R,interleukin 23 receptor,0.0
+2034,EPAS1,endothelial PAS domain protein 1,0.0
+2152,F3,"coagulation factor III, tissue factor",0.0
+1520,CTSS,cathepsin S,0.0
+9180,OSMR,oncostatin M receptor,0.0
+861,RUNX1,RUNX family transcription factor 1,0.0
+8651,SOCS1,suppressor of cytokine signaling 1,0.0
+8692,HYAL2,hyaluronidase 2,0.0
+9023,CH25H,cholesterol 25-hydroxylase,0.0
+961,CD47,CD47 molecule,0.0
+962,CD48,CD48 molecule,0.0
+9636,ISG15,ISG15 ubiquitin like modifier,0.0
+9647,PPM1F,"protein phosphatase, Mg2+/Mn2+ dependent 1F",0.0
+50615,IL21R,interleukin 21 receptor,0.0
+1359,CPA3,carboxypeptidase A3,0.0
+1147,CHUK,component of inhibitor of nuclear factor kappa B kinase complex,0.0
+114769,CARD16,caspase recruitment domain family member 16,0.0
+5430,POLR2A,RNA polymerase II subunit A,0.0
+5450,POU2AF1,POU class 2 homeobox associating factor 1,0.0
+50943,FOXP3,forkhead box P3,0.0
+51284,TLR7,toll like receptor 7,0.0
+5154,PDGFA,platelet derived growth factor subunit A,0.0
+5159,PDGFRB,platelet derived growth factor receptor beta,0.0
+10561,IFI44,interferon induced protein 44,0.0
+142685,ASB15,ankyrin repeat and SOCS box containing 15,0.0
+9447,AIM2,absent in melanoma 2,0.0
+947,CD34,CD34 molecule,0.0
+9510,ADAMTS1,ADAM metallopeptidase with thrombospondin type 1 motif 1,0.0
+9547,CXCL14,C-X-C motif chemokine ligand 14,0.0
+933,CD22,CD22 molecule,0.0
+9314,KLF4,KLF transcription factor 4,0.0
+11262,SP140,SP140 nuclear body protein,0.0
+112744,IL17F,interleukin 17F,0.0
+114548,NLRP3,NLR family pyrin domain containing 3,0.0
+94,ACVRL1,activin A receptor like type 1,0.0
+1788,DNMT3A,DNA methyltransferase 3 alpha,0.0
+958,CD40,CD40 molecule,0.0
+1397,CRIP2,cysteine rich protein 2,0.0
+1401,CRP,C-reactive protein,0.0
+1437,CSF2,colony stimulating factor 2,0.0

@@ -1,0 +1,5 @@
+class,spearman_rho,spearman_pvalue,top20_overlap,top20_overlap_percentage
+GLOBAL,0.968521802784466,0.0,16,80.0
+ABMR,0.9898682526475031,0.0,17,85.0
+NR,0.9882607032724531,0.0,13,65.0
+TCMR,0.9983121185456365,0.0,17,85.0
